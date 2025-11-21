@@ -1,13 +1,13 @@
 # Maintainer: Bruno Goncalves <bigbruno@gmail.com>
 
 pkgname=force-upgrade
-pkgver=$(date +%y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=22.10.06
+pkgrel=0656
 arch=('any')
 license=('GPL')
 url="https://github.com/biglinux/force-upgrade"
 pkgdesc="Force upgrade or reinstall pacman keys"
-source=("git+https://github.com/biglinux/force-upgrade.git")
+source=("git+https://github.com/biglinux/force-upgrade.git#branch=stable-22-10-06")
 md5sums=(SKIP)
 
 package() {
